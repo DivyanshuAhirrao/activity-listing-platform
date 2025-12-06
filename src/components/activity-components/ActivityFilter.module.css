@@ -1,0 +1,30 @@
+.filtersContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px;
+  background: var(--color-surface);
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.searchBox {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--color-border-secondary);
+}
+
+select,
+button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--color-border-secondary);
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+.resetBtn {
+  background: var(--color-danger);
+  color: white;
+}
