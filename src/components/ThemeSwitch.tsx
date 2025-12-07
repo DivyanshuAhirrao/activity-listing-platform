@@ -3,6 +3,8 @@ import FormControlLabel from "@mui/material/FormControlLabel";
 import Switch from "@mui/material/Switch";
 import { useAppDispatch, useAppSelector } from "@/redux/hooks";
 import { setIsLightTheme } from "@/redux/activitiesSlice";
+import styles from "./global.module.css";
+
 
 const MaterialUISwitch = styled(Switch)(({ theme }) => ({
   width: 62,
@@ -73,7 +75,7 @@ const ThemeSwitch = () => {
           onChange={() => dispatch(setIsLightTheme(!isLightTheme))}
         />
       }
-      label={`${isLightTheme ? "Light" : "Dark"} Theme`}
+      label={<span className={styles.themeLabel}>{isLightTheme ? "Light" : "Dark"} Theme</span>}
     />
   );
 };

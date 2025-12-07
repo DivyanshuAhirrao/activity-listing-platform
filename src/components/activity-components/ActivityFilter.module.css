@@ -26,5 +26,5 @@ button {
 
 .resetBtn {
   background: var(--color-danger);
-  color: white;
+  color: var(--color-text-primary);
 }
