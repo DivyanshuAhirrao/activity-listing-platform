@@ -63,10 +63,10 @@ const applyFilters = (
 
     switch (filters.sortBy) {
       case "dueDate":
-        const aDate = a.dueDate ? new Date(a.dueDate).getTime() : Infinity;
+        { const aDate = a.dueDate ? new Date(a.dueDate).getTime() : Infinity;
         const bDate = b.dueDate ? new Date(b.dueDate).getTime() : Infinity;
         compareValue = aDate - bDate;
-        break;
+        break; }
       case "createdAt":
         compareValue =
           new Date(a.createdAt).getTime() - new Date(b.createdAt).getTime();
